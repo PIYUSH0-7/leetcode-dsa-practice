@@ -4,7 +4,7 @@
 
 Do not just pass the tests; understand *why* the mathematical properties of the algorithm guarantee correctness.
 
-*Daily Insight:* Optimize memory usage, garbage collection overhead, and resource disposal.
+*Daily Insight:* Ensure clear, self-documenting code style with meaningful variable naming.
 
 <!-- THOUGHT_END -->
 
